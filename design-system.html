@@ -140,9 +140,17 @@
   .backlink:hover { color: var(--accent); }
   @media (max-width: 720px) {
     .page { padding: 32px 20px 72px; }
+    .ds-head .row-between { flex-direction: column; align-items: stretch !important; gap: 16px !important; }
+    .ds-head #btn-motyw { align-self: flex-start; }
+    section.ds { padding-top: 40px; margin-top: 32px; }
+    .examples { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+    .demo-body { padding: 16px; }
     .specimen { grid-template-columns: 1fr; }
     .proposal { grid-template-columns: 28px 1fr; }
     .proposal .badge { grid-column: 2; justify-self: start; }
+    .themepair { grid-template-columns: 1fr; }
+    .themepane + .themepane { border-top: 1px solid var(--border); border-left: 0; }
+    .ds-table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; white-space: nowrap; }
   }
 </style>
 </head>
@@ -1414,7 +1422,7 @@
     <h2>Ikonografia</h2>
     <p class="ds-note">Jedno źródło ikon: <strong>Lucide</strong>, pakiet
       <code>lucide-static@1.27.0</code>, geometria wklejona 1:1 — żadna ikona w tym projekcie
-      nie jest rysowana odręcznie. Sprite <code>assets/icons.js</code> ma 73 symboli, a każde
+      nie jest rysowana odręcznie. Sprite <code>assets/icons.js</code> ma 96 symboli, a każde
       <code>id</code> jest dokładną nazwą ikony w Lucide, więc <code>#i-thermometer</code> to
       <code>thermometer</code> z biblioteki i nic innego. Dodanie ikony = pobranie jej z Lucide
       i dopisanie wpisu do sprite'u; nowy rysunek albo ikona z innego zestawu nie wchodzą.</p>
@@ -1435,7 +1443,7 @@
         dawnych własnych rysunków <code>sb-*</code>.</dd>
     </dl>
 
-    <h3 class="ds-sub-h">Pełny sprite — 73 ikon</h3>
+    <h3 class="ds-sub-h">Pełny sprite — 96 ikon</h3>
     <div class="examples examples--wide" style="margin-top:24px">
       <div class="demo" data-od-id="ikony-nawigacja">
         <div class="demo-label">nawigacja i chrome · 15</div>
@@ -1476,7 +1484,7 @@
         </div>
       </div>
       <div class="demo" data-od-id="ikony-pogoda">
-        <div class="demo-label">pogoda · 6</div>
+        <div class="demo-label">pogoda i klimat · 8</div>
         <div class="demo-body">
           <div class="icongrid">
             <span class="iconcell"><span class="iconbox iconbox--38"><svg viewBox="0 0 24 24"><use href="#i-sun"/></svg></span><code>sun</code></span>
@@ -1487,6 +1495,23 @@
             <span class="iconcell"><span class="iconbox iconbox--38"><svg viewBox="0 0 24 24"><use href="#i-blinds"/></svg></span><code>blinds</code></span>
             <span class="iconcell"><span class="iconbox iconbox--38"><svg viewBox="0 0 24 24"><use href="#i-grid-2x2"/></svg></span><code>grid-2x2</code></span>
             <span class="iconcell"><span class="iconbox iconbox--38"><svg viewBox="0 0 24 24"><use href="#i-flame"/></svg></span><code>flame</code></span>
+          </div>
+        </div>
+      </div>
+      <div class="demo" data-od-id="ikony-pogoda-warunki">
+        <div class="demo-label">warunki atmosferyczne · 10</div>
+        <div class="demo-body">
+          <div class="icongrid">
+            <span class="iconcell"><span class="iconbox iconbox--38"><svg viewBox="0 0 24 24"><use href="#i-cloud-rain"/></svg></span><code>cloud-rain</code></span>
+            <span class="iconcell"><span class="iconbox iconbox--38"><svg viewBox="0 0 24 24"><use href="#i-cloud-sun-rain"/></svg></span><code>cloud-sun-rain</code></span>
+            <span class="iconcell"><span class="iconbox iconbox--38"><svg viewBox="0 0 24 24"><use href="#i-cloud-lightning"/></svg></span><code>cloud-lightning</code></span>
+            <span class="iconcell"><span class="iconbox iconbox--38"><svg viewBox="0 0 24 24"><use href="#i-cloud-snow"/></svg></span><code>cloud-snow</code></span>
+            <span class="iconcell"><span class="iconbox iconbox--38"><svg viewBox="0 0 24 24"><use href="#i-cloud-fog"/></svg></span><code>cloud-fog</code></span>
+            <span class="iconcell"><span class="iconbox iconbox--38"><svg viewBox="0 0 24 24"><use href="#i-cloud-moon"/></svg></span><code>cloud-moon</code></span>
+            <span class="iconcell"><span class="iconbox iconbox--38"><svg viewBox="0 0 24 24"><use href="#i-moon-star"/></svg></span><code>moon-star</code></span>
+            <span class="iconcell"><span class="iconbox iconbox--38"><svg viewBox="0 0 24 24"><use href="#i-sunrise"/></svg></span><code>sunrise</code></span>
+            <span class="iconcell"><span class="iconbox iconbox--38"><svg viewBox="0 0 24 24"><use href="#i-sunset"/></svg></span><code>sunset</code></span>
+            <span class="iconcell"><span class="iconbox iconbox--38"><svg viewBox="0 0 24 24"><use href="#i-umbrella"/></svg></span><code>umbrella</code></span>
           </div>
         </div>
       </div>
